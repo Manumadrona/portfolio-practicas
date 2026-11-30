@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Centro Veterinario y Refugio San Antón</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Centro Veterinario y Refugio San Antón</h1>
+        <img src="img/logo.png" alt="Logotipo Centro San Antón" width="180" height="60">
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#adopciones">Adopciones</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <aside>
+            <h2>Consejos de cuidado animal</h2>
+            <p>Lleva a tu mascota al veterinario una vez al año.</p>
+            <h2>Horarios de atención</h2>
+            <p>Lunes a viernes de 9:00 a 20:00</p>
+        </aside>
+
+        <section id="servicios">
+            <h2>Servicios</h2>
+            <table border="1">
+                <caption>Tarifas y servicios</caption>
+                <thead>
+                    <tr>
+                        <th>Servicio Veterinario</th>
+                        <th>Especie Destinada</th>
+                        <th>Tarifa (€)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Consulta</td>
+                        <td>Perro</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <td>Vacuna</td>
+                        <td>Gato</td>
+                        <td>25</td>
+                    </tr>
+                    <tr>
+                        <td>Revisión</td>
+                        <td>Conejo</td>
+                        <td>20</td>
+                    </tr>
+                    <tr>
+                        <td>Pelado</td>
+                        <td>Perro</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3">Oferta: primera consulta gratis</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Vídeo de presentación</h3>
+            <iframe src="https://www.youtube.com/embed/QcVfOew0F7M" width="560" height="315" title="Ubicación y presentación del centro San Antón" allowfullscreen></iframe>
+
+            <h3>Dónde estamos</h3>
+            <iframe src="https://www.google.com/maps?q=Beas,+Huelva&amp;output=embed" width="560" height="315" title="Ubicación y presentación del centro San Antón"></iframe>
+        </section>
+
+        <section id="adopciones">
+            <h2>Adopciones</h2>
+            <article>
+                <h2>Toby</h2>
+                <p>Perro de 2 años.</p>
+            </article>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>1. Datos Personales del Solicitante</legend>
+                    <p>
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" required placeholder="Ej. Carmen Morales">
+                    </p>
+                    <p>
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" required placeholder="nombre@ejemplo.com">
+                    </p>
+                    <p>
+                        <label for="telefono">Teléfono de Contacto:</label>
+                        <input type="tel" id="telefono" pattern="[0-9]{9}" placeholder="612345678">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>2. Información de la Solicitud</legend>
+                    <p>
+                        <label for="tipo">Tipo de Tramitación:</label>
+                        <select id="tipo">
+                            <option value="adopcion">Adopción</option>
+                            <option value="veterinaria">Cita Veterinaria</option>
+                            <option value="voluntariado">Voluntariado</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="motivacion">Motivación / Observaciones:</label>
+                        <textarea id="motivacion" rows="4" cols="50"></textarea>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="privacidad" required>
+                        <label for="privacidad">Acepto la política de privacidad</label>
+                    </p>
+                </fieldset>
+                <button type="submit">Enviar Solicitud</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Manuel Madrona</p>
+        <p>Curso académico 2026/2027</p>
+        <a href="mailto:contacto@refugiosananton.org">contacto@refugiosananton.org</a>
+    </footer>
+
+</body>
+</html>
